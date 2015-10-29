@@ -17,9 +17,9 @@ A `resource` is a self-contained piece of media content that can be consumed or 
 e.g. a video on YouTube, an image, a piece of software, a book, a game, a twitter feed, or an article.
 
 ### Primary Types
-1. `General` - The default type of learning resource, usually a type of media; a `Thing > CreativeWork` as defined by Schema.org
+1. `General` - The default type of learning resource, usually a type of media; a `Thing > CreativeWork` as defined by [Schema.org](http://schema.org/CreativeWork)
 2. `Stitch` - a special type of resource that has a single-use as a segue between two other elements. `Stitches` are especially used to craft a cohesive story within a Playlist made up of content that may have had multiple Authors. A `stitch` can also be used to segue between two separate `playlists`.
-3. `Tool`- a type of learning resource that is _used_ rather than _consumed_; could be a piece of software, a mechanical tool, or supplies used for learning; usually a `Thing > Product > IndividualProduct` as defined by Schema.org
+3. `Tool`- a type of learning resource that is _used_ rather than _consumed_; could be a piece of software, a mechanical tool, or supplies used for learning; usually a `Thing > Product > IndividualProduct` as defined by [Schema.org](http://schema.org/IndividualProduct)
 
 ### Attributes
 - Referenced by a unique URL
@@ -58,7 +58,7 @@ e.g. a video on YouTube, an image, a piece of software, a book, a game, a twitte
 - It may make sense to associate `Resources` with other `Resources`; for example, an educator may want to reference the first part of a three-part documentary and, therefore, only add the first part as a resource. The other two parts, however, they would also add and associate with the first part. Leaving them separate, but associated as a group will ensure discrete parts can be referenced but still understood as a related whole.
 
 ### Implications for Staff (a.k.a. Work to Do)
-- Develop a taxonomy for `type` and other properties; probably something that references existing semantic-web definitions on schema.org or the [Learning Resource Metadata Initiative](http://www.lrmi.net/) 
+- Develop a taxonomy for `type` and other properties; probably something that references existing semantic-web definitions on [schema.org](http://schema.org) or the [Learning Resource Metadata Initiative](http://www.lrmi.net/) 
 - Build an Add `Resource` Tool so that educators can add external resources, author internal resources, and associate them with other elements.
     - _Note: The internal authoring tools should probably be further down the roadmap for late 2016, especially given the substantial hosting requirements._
 - Develop a quick set of content guidelines to encourage quality Resource submissions as part of the Resource Builder.
