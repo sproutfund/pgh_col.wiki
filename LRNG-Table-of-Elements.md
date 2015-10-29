@@ -134,7 +134,7 @@ A `badge` is a publicly shareable digital credential that provides evidence of a
 - A `badge` should have a `progress` attribute that shows % complete, tracking the number of completed `XPs` and `resources` that are associated with the badge.
 - Where possible, every `badge` should map to a relevant `competency` in order to create relationships between `badges` that share learning outcomes and to help track overall progress towards `competencies`.
 - Some `badges` can operate with a prequisite structure, requiring that other badges be earned first before another `badge` is available to be earned.
-- The `badge` specification is built on the [Open Badges Standard](openbadgespec.org) which defines a `BadgeClass` as the "idea" of the `badge` as created by the `Issuer` and a `badge` `Assertion` as the specific `badge` as owned and earned by a unique learner.
+- The `badge` specification is built on the [Open Badges Standard](http://openbadgespec.org) which defines a `BadgeClass` as the "idea" of the `badge` as created by the `Issuer` and a `badge` `Assertion` as the specific `badge` as owned and earned by a unique learner.
     - In order to build out necessary properties of `badges` within the LRNG system, `Extensions` will need to be build for the Open Badges Standard that allow for things like:
         - Versioning
         - Relationships between badges (and prerequisite structures)
