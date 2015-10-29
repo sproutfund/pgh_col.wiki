@@ -1,6 +1,6 @@
 # The LRNG Table of Elements
 
-In LRNG we have 4 foundational elements: `Resource`, `XP`, `Badge`, a/Users/timothyfreemancook/Desktop/LRNG_table_of_element.mdnd `Playlist`. Below is the beginning of documentation that provides _definitions_ for the elements and their _relationships_ within the LRNG system.
+In LRNG we have 4 foundational elements: `Resource`, `XP`, `Badge`, and `Playlist`. Below is the beginning of documentation that provides _definitions_ for the elements and their _relationships_ within the LRNG system.
 
 ## tl;dr
 A learner consumes `resources` as part of engaging `XPs` which are then completed to earn `badges` as proof of progress through larger `playlists` of learning that are connected as part of a larger `learning map` (the sum of all playlists). 
