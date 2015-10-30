@@ -107,7 +107,7 @@ An `XP` is an activity that asks the learner to participate and provides instruc
 - Local, in-person `XPs` are one of the unique offerings of LRNG and should be featured prominently 
 - In content feeds, there should be a good mix of different types of `XPs`
 - Different types of `XPs` should be visually distinct in content feeds
-- An `OpportunityUnlocked` through the completion of an `XP` could result in the unlocking of other elements on the system; the completion of an `XP` `badge`, or `playlist` could result in the availability of an `XP`. e.g. if you complete the "EA Games" `Playlist` you could be eligible for an Internship `XP` at EA Games.
+- An `OpportunityUnlocked` through the completion of an `XP` could result in the unlocking of other elements on the system; the completion of an `XP`, `badge`, or `playlist` could result in the availability of an `XP`. e.g. if you complete the "EA Games" `Playlist` you could be eligible for an Internship `XP` at EA Games.
 
 ### Considerations (Things to Test)
 - How do we design small learning communities around each `XP`?
