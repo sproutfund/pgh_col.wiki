@@ -115,7 +115,7 @@ An `XP` is an activity that asks the learner to participate and provides instruc
 - The design of activity instructions needs to __not__ be just a boring to-do list, but rather an awesome media package that walks learners through the tutorial of the activity, like good game design
 - Learners should be able to "skip" the tutorial if they don't want or need it
 - `XPs` that have a `Global` scope should be subject to a serious curation process to ensure the quality of content; `XPs` that have a `Local` scope could be curated by the City anchor organization or through a peer review interface.
-
+-  Is it too heavy a lift for every XP to result in an artifact? Can we imagine useful XPs that won't result in an artifact that we wouldn't want to exclude? Particularly "hanging out" XPs.
 ### Implications for Staff (a.k.a. Work to Do)
 - Develop an __`XP` Builder__
     - Develop __`XP` Builder__ with smart form logic to streamline creation process
