@@ -133,8 +133,9 @@ A `badge` is a publicly shareable digital credential that provides evidence of a
 - While `badges` _can_ stand alone in the system, the Admin UX should encourage that all published badges have at least 1 associated `XP` and `resource`; Each `badge` should aim to have 3-5  associated `XPs` and should aim to represent around 20 or more hours of learning time.
 - A `badge` should have a `progress` attribute that shows % complete, tracking the number of completed `XPs` and `resources` that are associated with the badge.
 - Where possible, every `badge` should map to a relevant `competency` in order to create relationships between `badges` that share learning outcomes and to help track overall progress towards `competencies`.
-- Some `badges` can operate with a prequisite structure, requiring that other badges be earned first before another `badge` is available to be earned.
+- Some `badges` can operate with a prerequisite structure, requiring that other badges be earned first before another `badge` is available to be earned.
 - The `badge` specification is built on the [Open Badges Standard](http://openbadgespec.org) which defines a `BadgeClass` as the "idea" of the `badge` as created by the `Issuer` and a `badge` `Assertion` as the specific `badge` as owned and earned by a unique learner.
+- A `badge` `Assertion` should have all evidence baked into it from all associated `XPs` as well as additional evidence required solely for the `badge`.
     - In order to build out necessary properties of `badges` within the LRNG system, `Extensions` will need to be build for the Open Badges Standard that allow for things like:
         - Versioning
         - Relationships between badges (and prerequisite structures)
