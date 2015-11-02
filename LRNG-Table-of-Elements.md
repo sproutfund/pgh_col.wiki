@@ -13,7 +13,7 @@ A learner __uses__ a `resource` in order to __do__ an `XP` in order to __prove__
 
 ## 0. Resources
 ### Definition
-A `resource` is a self-contained piece of media content that can be consumed or used by the learner. 
+A `resource` is a tool or self-contained piece of media content that can be consumed or used by the learner. 
 e.g. a video on YouTube, an image, a piece of software, a book, a game, a twitter feed, or an article.
 
 ### Primary Types
