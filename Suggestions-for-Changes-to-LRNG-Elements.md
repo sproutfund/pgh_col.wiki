@@ -1,1 +1,9 @@
 We'll use this Wiki page to display suggestions for future iterations of the LRNG Elements document.
+
+Need clarification around 'topics' and `tags` and how they relate to `competency` and `category`/interest
+> - Each `XP` should be tagged with one or more `topics`
+> - Each `XP` should be tagged with any `competency` (i.e. Skills, Knowledge, Dispositions, etc.) that it aims to develop in the learner
+> - Where possible, every `badge` should map to a relevant `competency` in order to create relationships between `badges` that share learning outcomes and to help track overall progress towards `competencies`.
+> - Each `Playlist` should have tags and properties to associate it with one or more `topic`
+> - `Playlists` and the elements they contain should be created to map to `competency` maps that are defined by experts, university, and corporate partners to ensure that `playlists` connect to relevant post-secondary and workforce `competencies`.
+> - `tags` : related to category, interest, etc.
